@@ -1,0 +1,1382 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>人猿泰山(大人版)意大利_意大利成人版人猿泰山_丛林成长题材影视解析</title>
+<meta name="description" content="人猿泰山(大人版)意大利官方网站，专注丛林成长题材影视内容生态，汇聚原创高清精品内容与创作者社区，提供专业深度解析与持续运营的品牌内容平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f4d35'/%3E%3Cpath d='M18 46c4-14 10-22 14-22s10 8 14 22' stroke='%23e9c46a' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='16' r='6' fill='%23e9c46a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --green:#2f4d35;
+  --green-deep:#22382a;
+  --moss:#5a7d5a;
+  --earth:#8a6a4a;
+  --sand:#e9e2d0;
+  --gold:#e9c46a;
+  --ink:#20241f;
+  --muted:#6b7267;
+  --line:#d8d2c2;
+  --bg:#f7f4ec;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(34,56,42,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+:root{--stick-h:96px}
+section[id],div[id].anchor{scroll-margin-top:var(--stick-h)}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+
+/* 吸顶公告 + 页头 */
+.stick{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,244,236,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.announce{
+  background:linear-gradient(90deg,var(--green-deep),var(--green));
+  color:#f2eddc;
+  font-size:13.5px;
+  letter-spacing:.3px;
+}
+.announce .wrap{
+  display:flex;align-items:center;gap:12px;
+  padding:8px 0;overflow:hidden;white-space:nowrap;
+}
+.announce .tag{
+  flex:0 0 auto;background:var(--gold);color:#3b2c10;
+  font-weight:700;font-size:11.5px;padding:2px 9px;border-radius:20px;
+}
+.announce .ticker{overflow:hidden;flex:1}
+.announce .ticker span{display:inline-block;padding-right:60px;animation:ticker 26s linear infinite}
+@keyframes ticker{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.announce .close{flex:0 0 auto;color:#cfd9cc;font-size:16px;line-height:1;padding:0 2px}
+.announce .close:hover{color:#fff}
+
+.header{background:transparent}
+.header .wrap{
+  display:flex;align-items:center;gap:22px;
+  padding:14px 0;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand .mark{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(140deg,var(--green),var(--moss));
+  display:grid;place-items:center;color:var(--gold);
+  font-weight:800;font-size:20px;letter-spacing:-1px;
+}
+.brand b{font-size:19px;letter-spacing:.5px;color:var(--green-deep);display:block;line-height:1.2}
+.brand small{font-size:11.5px;color:var(--muted);letter-spacing:2px}
+.nav{display:flex;gap:4px;flex:1;flex-wrap:wrap}
+.nav a{
+  padding:7px 12px;border-radius:9px;font-size:14.5px;color:#3d463c;
+  transition:.2s;
+}
+.nav a:hover{background:#e9eddf;color:var(--green-deep)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search{
+  display:flex;align-items:center;gap:6px;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:6px 10px;transition:.2s;
+}
+.search:focus-within{border-color:var(--moss);box-shadow:0 0 0 3px rgba(90,125,90,.15)}
+.search input{border:none;outline:none;font-size:13.5px;width:130px;background:transparent;color:var(--ink)}
+.search button{color:var(--moss);font-size:14px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border-radius:10px;font-weight:600;font-size:14px;
+  padding:9px 17px;transition:.2s;white-space:nowrap;
+}
+.btn-primary{background:var(--green);color:#f6f2e4}
+.btn-primary:hover{background:var(--green-deep);transform:translateY(-1px)}
+.btn-ghost{border:1px solid var(--line);color:var(--green-deep);background:#fff}
+.btn-ghost:hover{border-color:var(--moss);background:#f2f6ec}
+.btn-gold{background:var(--gold);color:#3b2c10}
+.btn-gold:hover{filter:brightness(.95);transform:translateY(-1px)}
+.burger{display:none;font-size:22px;color:var(--green-deep);padding:4px 6px}
+.search-hint{font-size:12px;color:var(--moss);padding:2px 2px 6px;display:none}
+.search-hint.show{display:block}
+
+/* 首屏 5:5 */
+.hero{padding:44px 0 30px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+.hero-copy .kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:2px;color:var(--moss);
+  border:1px solid #c6d3bf;border-radius:30px;padding:4px 13px;margin-bottom:16px;
+  background:#eef2e6;
+}
+.hero-copy .kicker i{width:7px;height:7px;border-radius:50%;background:var(--gold);display:block}
+h1{
+  font-size:clamp(30px,4.4vw,50px);
+  line-height:1.18;letter-spacing:-.5px;
+  color:var(--green-deep);font-weight:800;
+}
+h1 em{font-style:normal;color:var(--earth);position:relative}
+.hero-copy .lead{
+  margin:16px 0 20px;color:#4b544a;font-size:16.5px;max-width:520px;
+}
+.hero-desc{font-size:14.5px;color:#5c655a;max-width:540px;margin-bottom:22px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:520px}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:13px;
+  padding:11px 13px;
+}
+.stat b{display:block;font-size:21px;color:var(--green-deep);line-height:1.2}
+.stat span{font-size:12px;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art .main-shot{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:5/5;
+}
+.hero-art .main-shot img{width:100%;height:100%;object-fit:cover}
+.hero-art .float-chip{
+  position:absolute;left:-14px;bottom:20px;
+  background:#fff;border-radius:14px;padding:11px 15px;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:10px;
+  max-width:250px;
+}
+.hero-art .float-chip .dot{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--moss),var(--green));display:grid;place-items:center;color:var(--gold);font-weight:700;font-size:15px}
+.hero-art .float-chip b{font-size:13.5px;display:block;color:var(--green-deep);line-height:1.3}
+.hero-art .float-chip small{font-size:11.5px;color:var(--muted)}
+
+/* 通用 section 头 */
+.sec{padding:46px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head .t{max-width:660px}
+.eyebrow{font-size:12.5px;letter-spacing:2.5px;color:var(--moss);font-weight:600;margin-bottom:6px;text-transform:uppercase}
+h2{font-size:clamp(23px,3vw,32px);color:var(--green-deep);line-height:1.3;letter-spacing:-.3px}
+.sec-head p{color:var(--muted);font-size:14.5px;margin-top:9px}
+.sec-head .link{font-size:14px;color:var(--green);font-weight:600;border-bottom:1px dashed var(--moss);padding-bottom:2px}
+.sec-head .link:hover{color:var(--earth);border-color:var(--earth)}
+
+/* 焦点视频 */
+.focus-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:26px;align-items:start}
+.focus-card{
+  background:#fff;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:.25s;
+}
+.focus-card:hover{transform:translateY(-4px)}
+.focus-card .cover{position:relative;aspect-ratio:16/10}
+.focus-card .cover img{width:100%;height:100%;object-fit:cover}
+.play-badge{
+  position:absolute;inset:0;display:grid;place-items:center;
+  background:linear-gradient(180deg,rgba(20,30,20,.05),rgba(20,30,20,.55));
+}
+.play-badge span{
+  width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.92);
+  display:grid;place-items:center;color:var(--green-deep);font-size:20px;
+  box-shadow:0 6px 20px rgba(0,0,0,.25);
+}
+.tag-abs{position:absolute;top:13px;left:13px;background:var(--gold);color:#3b2c10;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:20px}
+.focus-body{padding:18px 20px 20px}
+.focus-body h3{font-size:20px;color:var(--green-deep);line-height:1.4;margin-bottom:8px}
+.focus-body p{font-size:14px;color:#5a635a;margin-bottom:12px}
+.meta-row{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.chip{font-size:11.5px;background:#eef2e6;color:var(--green);padding:3px 10px;border-radius:20px;border:1px solid #d9e2d1}
+.data-row{display:flex;gap:16px;font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:11px;margin-bottom:11px;flex-wrap:wrap}
+.act-row{display:flex;gap:8px;flex-wrap:wrap}
+.act{
+  font-size:12.5px;padding:5px 11px;border-radius:20px;border:1px solid var(--line);
+  color:#4b544a;background:#fff;display:inline-flex;align-items:center;gap:5px;transition:.18s;
+}
+.act:hover{border-color:var(--moss);background:#f4f8ef}
+.act.on{background:#fdeef0;border-color:#e6a4ad;color:#b23a4b}
+
+.vlist{display:flex;flex-direction:column;gap:12px}
+.vitem{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;display:grid;grid-template-columns:44px 1fr auto;gap:13px;align-items:start;
+  transition:.22s;
+}
+.vitem:hover{border-color:#b9c9b0;box-shadow:0 6px 18px rgba(34,56,42,.08);transform:translateX(3px)}
+.vnum{
+  width:44px;height:44px;border-radius:12px;background:#eef2e6;color:var(--green);
+  display:grid;place-items:center;font-weight:800;font-size:16px;
+}
+.vitem h4{font-size:15.5px;color:var(--green-deep);line-height:1.45;margin-bottom:4px}
+.vitem p{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:7px}
+.vitem .vfoot{display:flex;gap:12px;font-size:12px;color:#8a917f;flex-wrap:wrap}
+.vitem .vact{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.mini-like{font-size:12px;color:#5c655a;border:1px solid var(--line);border-radius:20px;padding:3px 10px;white-space:nowrap;transition:.18s}
+.mini-like.on{background:#fdeef0;border-color:#e6a4ad;color:#b23a4b}
+
+/* 视频列表区 单列图文列表 */
+.vlist2{display:flex;flex-direction:column;gap:16px}
+.vrow{
+  background:#fff;border-radius:16px;border:1px solid var(--line);
+  display:grid;grid-template-columns:200px 1fr;gap:18px;padding:16px;align-items:stretch;
+  transition:.22s;
+}
+.vrow:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.vrow .thumb{border-radius:12px;overflow:hidden;aspect-ratio:16/10}
+.vrow .thumb img{width:100%;height:100%;object-fit:cover}
+.vrow .body{display:flex;flex-direction:column;min-width:0}
+.vrow h3{font-size:17.5px;color:var(--green-deep);margin-bottom:6px;line-height:1.45}
+.vrow p{font-size:13.5px;color:#5a635a;margin-bottom:9px}
+
+/* 关键词解析 */
+.explain{background:#eef2e6;border-top:1px solid #dbe3d3;border-bottom:1px solid #dbe3d3}
+.explain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.ex-box{background:#fff;border-radius:16px;padding:22px 24px;border:1px solid #dde5d5}
+.ex-box h3{font-size:18px;color:var(--green-deep);margin-bottom:10px;display:flex;align-items:center;gap:9px}
+.ex-box h3 .n{
+  width:28px;height:28px;border-radius:8px;background:var(--green);color:var(--gold);
+  display:grid;place-items:center;font-size:13px;font-weight:800;flex:0 0 auto;
+}
+.ex-box p{font-size:14px;color:#4d564c;margin-bottom:9px}
+.ex-box p:last-child{margin-bottom:0}
+.ex-wide{grid-column:1/-1}
+.ex-wide .split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.ex-wide .split .art{border-radius:14px;overflow:hidden;aspect-ratio:16/10}
+.ex-wide .split .art img{width:100%;height:100%;object-fit:cover}
+
+/* 专题 */
+.spec-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.spec{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 20px 18px;
+  display:flex;flex-direction:column;transition:.22s;
+}
+.spec:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.spec .st{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.spec .st .state{font-size:11.5px;color:#7a6a2e;background:#fbf3d8;border:1px solid #ecd9a0;padding:2px 9px;border-radius:20px;white-space:nowrap}
+.spec .st .state.done{color:#3d6b45;background:#e8f3e6;border-color:#c4ddc0}
+.spec h3{font-size:17px;color:var(--green-deep);margin-bottom:7px}
+.spec .desc{font-size:13px;color:var(--muted);margin-bottom:13px}
+.spec ul{list-style:none;display:flex;flex-direction:column;gap:7px;margin-bottom:2px}
+.spec ul li{font-size:13px;color:#4b544a;padding-left:15px;position:relative}
+.spec ul li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--moss)}
+
+/* 作者 双列简介 */
+.auth-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;
+  display:grid;grid-template-columns:64px 1fr;gap:15px;align-items:start;
+  transition:.22s;
+}
+.author:hover{box-shadow:var(--shadow);border-color:#c2d1ba}
+.avatar{
+  width:64px;height:64px;border-radius:50%;display:grid;place-items:center;
+  color:#fff;font-weight:800;font-size:23px;letter-spacing:-1px;
+}
+.author h3{font-size:16px;color:var(--green-deep);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author h3 .field{font-size:11px;font-weight:600;color:var(--moss);background:#eef2e6;border-radius:20px;padding:1px 9px}
+.author .nums{font-size:12px;color:#8a917f;margin:4px 0 7px;display:flex;gap:14px;flex-wrap:wrap}
+.author p{font-size:13px;color:#5a635a}
+.author .more-author{margin-top:9px;font-size:12.5px;color:var(--green);border-bottom:1px dashed var(--moss);display:inline-block}
+.author .more-author:hover{color:var(--earth);border-color:var(--earth)}
+
+/* 评价 双列短评 */
+.rev-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rev{
+  background:#fff;border-radius:14px;padding:16px 18px;border:1px solid var(--line);
+  border-left:4px solid var(--moss);
+}
+.rev:nth-child(3n+2){border-left-color:var(--gold)}
+.rev:nth-child(3n+3){border-left-color:var(--earth)}
+.rev p{font-size:13.5px;color:#4b544a;margin-bottom:11px}
+.rev .who{display:flex;align-items:center;gap:9px;font-size:12.5px;color:var(--muted)}
+.rev .who .a{
+  width:30px;height:30px;border-radius:50%;color:#fff;display:grid;place-items:center;
+  font-weight:700;font-size:12.5px;
+}
+.rev .stars{color:var(--gold);font-size:12px;letter-spacing:1px}
+
+/* 数据榜单 */
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rank{
+  background:var(--green-deep);color:#e7e2d2;border-radius:16px;padding:20px;
+}
+.rank:nth-child(1){background:linear-gradient(160deg,#2f4d35,#1e3024)}
+.rank:nth-child(2){background:linear-gradient(160deg,#5a7d5a,#365039)}
+.rank:nth-child(3){background:linear-gradient(160deg,#8a6a4a,#5d4630)}
+.rank h3{font-size:16px;margin-bottom:4px;color:#fff}
+.rank small{font-size:12px;color:#c6cdbe}
+.rank ol{list-style:none;margin-top:13px;display:flex;flex-direction:column;gap:9px}
+.rank ol li{display:grid;grid-template-columns:20px 1fr auto;gap:9px;font-size:13px;align-items:center;border-bottom:1px dashed rgba(255,255,255,.15);padding-bottom:8px}
+.rank ol li:last-child{border-bottom:none;padding-bottom:0}
+.rank ol li i{font-style:normal;font-weight:800;color:var(--gold);font-size:13px}
+.rank ol li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank ol li em{font-style:normal;font-size:11.5px;color:#c6cdbe;white-space:nowrap}
+
+/* 企业动态 / 合作 / FAQ */
+.aux-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start}
+.news{background:#fff;border-radius:16px;border:1px solid var(--line);padding:8px 22px}
+.news-item{display:grid;grid-template-columns:70px 1fr;gap:14px;padding:15px 0;border-bottom:1px dashed var(--line);align-items:start}
+.news-item:last-child{border-bottom:none}
+.news-item time{font-size:12px;color:var(--moss);font-weight:600;line-height:1.7}
+.news-item h3{font-size:14.5px;color:var(--green-deep);margin-bottom:4px}
+.news-item p{font-size:13px;color:var(--muted)}
+.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 14px;font-size:13.5px;color:#4b544a;display:flex;align-items:center;gap:9px;
+}
+.partner .pdot{width:9px;height:9px;border-radius:50%;background:var(--moss);flex:0 0 auto}
+.partner:nth-child(2n) .pdot{background:var(--gold)}
+.partner:nth-child(3n) .pdot{background:var(--earth)}
+
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:0;margin-bottom:10px;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:14px 18px;font-size:14.5px;color:var(--green-deep);font-weight:600;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--moss);font-size:19px;font-weight:400;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 18px 15px;font-size:13.5px;color:#5a635a}
+
+/* 底部 CTA / 投稿 */
+.cta-band{
+  background:linear-gradient(120deg,var(--green-deep),var(--green) 60%,var(--moss));
+  border-radius:22px;padding:36px 34px;color:#f2eddc;
+  display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;
+}
+.cta-band h2{color:#fff;font-size:clamp(21px,2.6vw,28px)}
+.cta-band p{font-size:14px;color:#d9ddce;margin-top:7px;max-width:560px}
+.cta-band .btns{display:flex;gap:11px;flex-wrap:wrap}
+.cta-band .btn-gold{padding:11px 20px}
+
+/* 页脚 */
+footer{background:#1e2e22;color:#b9c4b3;padding:46px 0 0;margin-top:46px;font-size:13.5px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding-bottom:34px}
+.foot-brand .brand b{color:#fff}
+.foot-brand .brand small{color:#8fa089}
+.foot-brand p{margin-top:13px;color:#93a08d;font-size:13px;max-width:300px}
+.foot-col h4{color:#e9e4d6;font-size:14px;margin-bottom:12px;font-weight:600}
+.foot-col a{display:block;color:#93a08d;padding:3px 0;font-size:13px}
+.foot-col a:hover{color:var(--gold)}
+.foot-bottom{
+  border-top:1px solid #33452f;padding:17px 0;display:flex;justify-content:space-between;
+  gap:14px;flex-wrap:wrap;font-size:12.5px;color:#7f9079;
+}
+
+/* toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+  background:var(--green-deep);color:#f2eddc;padding:11px 22px;border-radius:30px;
+  font-size:13.5px;opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.modal{position:fixed;inset:0;background:rgba(20,30,20,.55);display:none;place-items:center;z-index:250;padding:20px}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;padding:26px;width:min(520px,100%);
+  max-height:86vh;overflow:auto;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal-card h3{color:var(--green-deep);font-size:19px;margin-bottom:12px}
+.modal-card p{font-size:14px;color:#5a635a;margin-bottom:14px}
+.modal-card .close-m{float:right;font-size:20px;color:var(--muted);line-height:1}
+.modal-card label{display:block;font-size:13px;color:#4b544a;margin:10px 0 5px}
+.modal-card input,.modal-card textarea,.modal-card select{
+  width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 12px;
+  font-family:inherit;font-size:13.5px;outline:none;background:#fbfaf5;
+}
+.modal-card input:focus,.modal-card textarea:focus,.modal-card select:focus{border-color:var(--moss)}
+.modal-card textarea{resize:vertical;min-height:84px}
+.modal-card .m-act{margin-top:16px;display:flex;gap:10px;justify-content:flex-end}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.share-row .btn{flex:1 1 auto;justify-content:center}
+
+.top-btn{
+  position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;
+  background:var(--green);color:var(--gold);display:grid;place-items:center;font-size:18px;
+  box-shadow:var(--shadow);z-index:200;opacity:0;pointer-events:none;transition:.3s;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--green-deep)}
+
+/* 响应式 */
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-art .main-shot{aspect-ratio:16/10}
+  .hero-art .float-chip{left:14px;bottom:14px}
+  .focus-grid{grid-template-columns:1fr}
+  .explain-grid{grid-template-columns:1fr}
+  .ex-wide{grid-column:auto}
+  .ex-wide .split{grid-template-columns:1fr}
+  .spec-grid{grid-template-columns:1fr 1fr}
+  .auth-grid{grid-template-columns:1fr}
+  .rank-grid{grid-template-columns:1fr}
+  .aux-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav{display:none}
+  .burger{display:block}
+  .nav.open{
+    display:flex;position:absolute;left:0;right:0;top:100%;
+    background:rgba(247,244,236,.99);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:12px 5vw 18px;gap:2px;box-shadow:0 12px 28px rgba(34,56,42,.14);
+  }
+  .header .wrap{position:relative;flex-wrap:wrap}
+  .search input{width:92px}
+}
+@media(max-width:640px){
+  .vitem{grid-template-columns:38px 1fr}
+  .vitem .vact{grid-column:1/-1;flex-direction:row;justify-content:flex-end}
+  .vrow{grid-template-columns:1fr}
+  .spec-grid{grid-template-columns:1fr}
+  .rev-wrap{grid-template-columns:1fr}
+  .partners{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .cta-band{padding:26px 22px}
+  .foot-grid{grid-template-columns:1fr}
+  .sec{padding:34px 0}
+  .head-tools .btn-primary{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick">
+  <div class="announce" id="announceBar">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="ticker">
+        <span>《人猿泰山(大人版)意大利》丛林成长影像企划 第二季正式上线｜新增 12 部高清正版解析 · 创作者招募通道开启 · 第 3 期主题比赛「雨林与成长」开始报名 · 全新榜单「口碑榜」上线</span>
+        <span>《人猿泰山(大人版)意大利》丛林成长影像企划 第二季正式上线｜新增 12 部高清正版解析 · 创作者招募通道开启 · 第 3 期主题比赛「雨林与成长」开始报名 · 全新榜单「口碑榜」上线</span>
+      </div>
+      <button class="close" id="announceClose" aria-label="收起公告">✕</button>
+    </div>
+  </div>
+  <header class="header">
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <span class="mark">泰</span>
+        <span>
+          <b>丛林映像 Taoist</b>
+          <small>官方网站 · 人猿泰山(大人版)意大利</small>
+        </span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="#hero">品牌首屏</a>
+        <a href="#focus">焦点推荐</a>
+        <a href="#explain">深度解析</a>
+        <a href="#specials">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#rank">数据榜单</a>
+        <a href="#aux">企业动态</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search" role="search">
+          <input id="searchInput" type="search" placeholder="搜索内容 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" aria-label="搜索">🔍</button>
+        </div>
+        <button class="btn btn-primary" id="submitBtnTop">投稿入口</button>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 5:5 -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="kicker"><i></i> 官网 · 丛林成长主题视频品牌</span>
+        <h1>人猿泰山(大人版)意大利</h1>
+        <p class="lead">以丛林成长叙事为内核，构建面向成人群体的高品质影像内容生态。我们围绕《人猿泰山(大人版)意大利》这一主题，持续打磨原创、正版、高清的品牌内容矩阵。</p>
+        <p class="hero-desc">作为深耕垂直领域的视频品牌官网，丛林映像 Taoist 联合多位创作者与企业伙伴，搭建集内容发布、深度解析、创作交流与社区互动于一体的平台，为每一位观众提供值得信赖的观看与创作体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">观看焦点内容</a>
+          <a class="btn btn-ghost" href="#explain">阅读深度解析</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1,860+</b><span>原创高清内容</span></div>
+          <div class="stat"><b>48.6万</b><span>社区注册用户</span></div>
+          <div class="stat"><b>92.3%</b><span>用户好口碑占比</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="main-shot">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23c8d8b8'/%3E%3Cstop offset='.5' stop-color='%2387a37c'/%3E%3Cstop offset='1' stop-color='%232f4d35'/%3E%3C/linearGradient%3E%3ClinearGradient id='trunk' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%234a3826'/%3E%3Cstop offset='1' stop-color='%238a6a4a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='800' fill='url(%23sky)'/%3E%3Ccircle cx='620' cy='150' r='92' fill='%23e9c46a' opacity='.75'/%3E%3Cg opacity='.9'%3E%3Crect x='90' y='0' width='58' height='800' fill='url(%23trunk)'/%3E%3Crect x='660' y='0' width='74' height='800' fill='url(%23trunk)'/%3E%3C/g%3E%3Cg fill='%2322382a' opacity='.85'%3E%3Cpath d='M0 620 Q120 520 240 600 T520 580 T800 640 L800 800 L0 800 Z'/%3E%3C/g%3E%3Cg fill='%235a7d5a'%3E%3Cpath d='M120 300 q70 -80 140 0 q-70 40 -140 0 Z'/%3E%3Cpath d='M560 250 q80 -90 160 0 q-80 46 -160 0 Z'/%3E%3Cpath d='M340 420 q90 -96 180 0 q-90 50 -180 0 Z' opacity='.8'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M300 700 q40 -180 90 -180 q50 0 90 180' stroke='%23e9e2d0' stroke-width='6' fill='none' opacity='.6'/%3E%3Ccircle cx='392' cy='452' r='34' fill='%23e9e2d0'/%3E%3Cpath d='M362 520 q30 -30 60 0 l-6 60 q-24 18 -48 0 Z' fill='%23e9e2d0'/%3E%3C/g%3E%3Cg fill='%23e9c46a' opacity='.9'%3E%3Ccircle cx='200' cy='160' r='6'/%3E%3Ccircle cx='500' cy='120' r='4'/%3E%3Ccircle cx='720' cy='360' r='5'/%3E%3C/g%3E%3C/svg%3E" alt="丛林映像品牌主视觉：雨林光影中的泰山剪影与金色落日" width="800" height="800">
+        </div>
+        <div class="float-chip">
+          <span class="dot">▶</span>
+          <span>
+            <b>本周首发 · 高清正版</b>
+            <small>《雨林回声：成长的第一课》</small>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点/热门 -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <div class="eyebrow">Focus / 焦点内容</div>
+          <h2>人猿泰山(大人版)意大利 焦点推荐</h2>
+          <p>编辑团队从本周更新中精选的代表内容，兼顾叙事深度与观看体验，呈现这一主题在镜头语言上的更多可能。</p>
+        </div>
+        <a class="link" href="#videos">查看全部视频 &rarr;</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322382a'/%3E%3Cstop offset='.6' stop-color='%235a7d5a'/%3E%3Cstop offset='1' stop-color='%23c8d8b8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23g1)'/%3E%3Cg stroke='%23e9e2d0' stroke-width='3' fill='none' opacity='.55'%3E%3Cpath d='M60 340 Q140 170 240 300 T440 260 T600 320'/%3E%3Cpath d='M80 350 Q160 200 260 320 T460 280 T610 330' opacity='.4'/%3E%3C/g%3E%3Cg fill='%23e9c46a'%3E%3Ccircle cx='510' cy='90' r='44' opacity='.85'/%3E%3C/g%3E%3Cg fill='%2322382a' opacity='.8'%3E%3Crect x='60' y='0' width='22' height='400'/%3E%3Crect x='560' y='0' width='26' height='400'/%3E%3C/g%3E%3C/svg%3E" alt="焦点视频封面：雨林深处瀑布与攀爬身影的剪影" width="640" height="400">
+            <span class="tag-abs">焦点</span>
+            <div class="play-badge"><span>▶</span></div>
+          </div>
+          <div class="focus-body">
+            <h3>雨林回声：成长的第一课</h3>
+            <p>以第一视角记录“泰山式成长”的关键节点，从攀爬、涉水到独自穿越雨林，配合创作者的专业分镜解读，还原自然与人的真实关系。</p>
+            <div class="meta-row">
+              <span class="chip">创作幕后</span><span class="chip">丛林叙事</span><span class="chip">高清正版</span>
+            </div>
+            <div class="data-row">
+              <span>▶ 32.8万播放</span><span>♡ 1.9万点赞</span><span>★ 4,206收藏</span>
+            </div>
+            <div class="act-row">
+              <button class="act like-btn" data-likes="19000">♡ 点赞</button>
+              <button class="act fav-btn">★ 收藏</button>
+              <button class="act cmt-btn">💬 评论</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist" id="videos">
+          <div class="vitem">
+            <span class="vnum">01</span>
+            <div>
+              <h4>丛林视听语言：意大利取景地观察</h4>
+              <p>从光线、湿度到植被层次，解析意大利实景拍摄如何塑造这一题材的独特质感。</p>
+              <div class="vfoot"><span>行业观察</span><span>▶ 12.4万</span><span>@林壑</span></div>
+            </div>
+            <div class="vact">
+              <button class="mini-like" data-likes="8600">♡ 8.6k</button>
+              <button class="act" style="padding:3px 9px">收藏</button>
+            </div>
+          </div>
+          <div class="vitem">
+            <span class="vnum">02</span>
+            <div>
+              <h4>成人视角下的成长母题再读</h4>
+              <p>当经典母题面向成年观众，故事如何从冒险转向自我认同？三位创作者展开对谈。</p>
+              <div class="vfoot"><span>人物访谈</span><span>▶ 9.7万</span><span>@青苔电台</span></div>
+            </div>
+            <div class="vact">
+              <button class="mini-like" data-likes="6100">♡ 6.1k</button>
+              <button class="act" style="padding:3px 9px">收藏</button>
+            </div>
+          </div>
+          <div class="vitem">
+            <span class="vnum">03</span>
+            <div>
+              <h4>三分钟读懂分镜：树冠追逐段落拆解</h4>
+              <p>逐帧讲解高速运动镜头的调度方式，含拍摄清单与安全规范要点。</p>
+              <div class="vfoot"><span>教程干货</span><span>▶ 8.2万</span><span>@镜头笔记</span></div>
+            </div>
+            <div class="vact">
+              <button class="mini-like" data-likes="5200">♡ 5.2k</button>
+              <button class="act" style="padding:3px 9px">收藏</button>
+            </div>
+          </div>
+          <div class="vitem">
+            <span class="vnum">04</span>
+            <div>
+              <h4>雨声与呼吸：环境音采集实录</h4>
+              <p>创作者在雨季连续七天记录丛林声音，并分享音频后期的处理思路。</p>
+              <div class="vfoot"><span>实用技巧</span><span>▶ 7.6万</span><span>@闻声</span></div>
+            </div>
+            <div class="vact">
+              <button class="mini-like" data-likes="4400">♡ 4.4k</button>
+              <button class="act" style="padding:3px 9px">收藏</button>
+            </div>
+          </div>
+          <div class="vitem">
+            <span class="vnum">05</span>
+            <div>
+              <h4>从灵感到成片：一部长片的诞生</h4>
+              <p>完整复盘 42 天筹备过程，包括场地、团队、预算与内容审核流程。</p>
+              <div class="vfoot"><span>品牌故事</span><span>▶ 6.9万</span><span>@长镜计划</span></div>
+            </div>
+            <div class="vact">
+              <button class="mini-like" data-likes="3900">♡ 3.9k</button>
+              <button class="act" style="padding:3px 9px">收藏</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频列表 -->
+  <section class="sec" id="list">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <div class="eyebrow">Editorial / 精选视频</div>
+          <h2>人猿泰山(大人版)意大利 精品内容列表</h2>
+          <p>每一条内容都经过主题相关性、画面完成度与信息密度的三重筛选，按更新顺序呈现。</p>
+        </div>
+      </div>
+      <div class="vlist2">
+        <article class="vrow">
+          <div class="thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%23365a3d'/%3E%3Cg fill='%23e9e2d0' opacity='.9'%3E%3Cpath d='M40 220 q60 -120 120 -40 q60 80 120 -30 q40 -70 80 -10' stroke='%23e9e2d0' stroke-width='4' fill='none'/%3E%3C/g%3E%3Cg fill='%23e9c46a'%3E%3Ccircle cx='320' cy='60' r='26'/%3E%3C/g%3E%3Cg fill='%2322382a'%3E%3Crect x='0' y='200' width='400' height='50'/%3E%3Crect x='20' y='0' width='16' height='250'/%3E%3Crect x='360' y='0' width='18' height='250'/%3E%3C/g%3E%3C/svg%3E" alt="精选视频封面：林间小径上的行进剪影与日光" width="400" height="250">
+          </div>
+          <div class="body">
+            <h3>沿着藤蔓向上：一段关于勇气与耐心的影像实验</h3>
+            <p>创作者用三段不同节奏的片段，呈现同一条攀爬路线的三种情绪表达，并在片尾附上拍摄器材与时间轴。</p>
+            <div class="meta-row"><span class="chip">日常记录</span><span class="chip">创作幕后</span></div>
+            <div class="data-row"><span>@藤与风</span><span>▶ 18.3万</span><span>♡ 9,240</span><span>★ 2,110</span></div>
+            <div class="act-row">
+              <button class="act like-btn" data-likes="9240">♡ 点赞</button>
+              <button class="act fav-btn">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="vrow">
+          <div class="thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Cdefs%3E%3ClinearGradient id='w1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238a6a4a'/%3E%3Cstop offset='1' stop-color='%23e9c46a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='250' fill='url(%23w1)'/%3E%3Cg stroke='%2322382a' stroke-width='5' fill='none' opacity='.6'%3E%3Cpath d='M0 180 Q100 110 200 170 T400 150'/%3E%3Cpath d='M0 205 Q100 145 200 195 T400 175'/%3E%3C/g%3E%3Cg fill='%232f4d35'%3E%3Cpath d='M120 250 l30 -90 l30 90 Z'/%3E%3Cpath d='M260 250 l24 -70 l24 70 Z'/%3E%3C/g%3E%3Ccircle cx='90' cy='60' r='30' fill='%23e9e2d0' opacity='.7'/%3E%3C/svg%3E" alt="精选视频封面：夕阳下的河岸与远行背影" width="400" height="250">
+          </div>
+          <div class="body">
+            <h3>河岸七公里：徒步记录与途中三次停顿</h3>
+            <p>一次不刻意设计的行走，却拍下了最真实的呼吸感。片中记录了路线节点、补给点与天气变化。</p>
+            <div class="meta-row"><span class="chip">户外活动</span><span class="chip">治愈影像</span></div>
+            <div class="data-row"><span>@远岸</span><span>▶ 11.6万</span><span>♡ 6,180</span><span>★ 1,540</span></div>
+            <div class="act-row">
+              <button class="act like-btn" data-likes="6180">♡ 点赞</button>
+              <button class="act fav-btn">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="vrow">
+          <div class="thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%231e2e22'/%3E%3Cg fill='none' stroke='%23e9c46a' stroke-width='3' opacity='.85'%3E%3Ccircle cx='200' cy='125' r='70'/%3E%3Ccircle cx='200' cy='125' r='46'/%3E%3Ccircle cx='200' cy='125' r='22'/%3E%3C/g%3E%3Cg stroke='%235a7d5a' stroke-width='2' opacity='.6'%3E%3Cpath d='M0 125 H400 M200 0 V250'/%3E%3C/g%3E%3Cg fill='%23e9e2d0'%3E%3Ccircle cx='90' cy='50' r='3'/%3E%3Ccircle cx='330' cy='200' r='3'/%3E%3Ccircle cx='300' cy='60' r='2'/%3E%3C/g%3E%3C/svg%3E" alt="精选视频封面：同心圆光轨构成的声音可视化图形" width="400" height="250">
+          </div>
+          <div class="body">
+            <h3>把丛林声音带回城市：一份可复用的收音清单</h3>
+            <p>从设备选择到防风技巧，再到后期降噪，创作者把自己踩过的坑整理成可复用的操作清单。</p>
+            <div class="meta-row"><span class="chip">经验分享</span><span class="chip">实用技巧</span></div>
+            <div class="data-row"><span>@闻声</span><span>▶ 9.4万</span><span>♡ 5,170</span><span>★ 1,980</span></div>
+            <div class="act-row">
+              <button class="act like-btn" data-likes="5170">♡ 点赞</button>
+              <button class="act fav-btn">★ 收藏</button>
+              <button class="act share-btn">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析（800字以上） -->
+  <section class="sec explain" id="explain">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <div class="eyebrow">Deep Dive / 关键词解析</div>
+          <h2>人猿泰山(大人版)意大利 主题深度解析</h2>
+          <p>围绕这一关键词，我们从题材源流、创作方法、审阅尺度与社区生态四个角度展开，帮助理解内容背后的判断标准。</p>
+        </div>
+      </div>
+      <div class="explain-grid">
+        <div class="ex-box">
+          <h3><span class="n">1</span>题材源流：从经典冒险到成人叙事</h3>
+          <p>“人猿泰山(大人版)意大利”这一表述本身包含了三个层次的指向：经典丛林成长母题、面向成年观众的表达尺度，以及意大利实景拍摄带来的地域质感。理解这三点，才不会把内容简单理解为一次翻拍或致敬。经典文本提供的是成长结构——被自然抚养、在两种世界之间寻找身份、最终完成自我确认。所谓“大人版”，在正规内容的语境里，指的是叙事重心从奇观冒险转向心理与关系，讨论责任、孤独、归属等更成熟的命题，而不是走向低俗化。</p>
+          <p>至于“意大利”这一地域标签，在实操中往往体现在取景、光影与人文氛围上。地中海气候下的植被层次、石砌小镇与山林的交界、午后偏暖的色温，都会让同一段故事呈现出不同于热带雨林的观看感受。我们在内容审核与推荐中，会优先呈现这类具有清晰地域信息的作品，因为它们让主题获得了可被验证的真实质感。</p>
+        </div>
+        <div class="ex-box">
+          <h3><span class="n">2</span>创作方法：把抽象母题变成可拍的清单</h3>
+          <p>很多创作者在拿到这个主题时，第一反应是“太难拍”。我们的建议是把它拆解成可执行的清单：先确定一条明确的行为线，比如攀爬、涉水、搭建庇护所；再确定一个情绪转折，比如从犹豫到决定；最后确定一个可视化的符号，比如绳索、苔痕、水面倒影。三步确定之后，拍摄就有了骨架。</p>
+          <p>在实际拍摄中，安全与合规永远是第一位的。涉及林区、水域或高空的内容，需要提前报备、结伴出行并配备保护装备；涉及表演与再现的片段，应在片头或简介中明确标注“情景演绎”，避免误导观众。我们平台对上传内容实行人工复核，重点关注信息真实性、画面授权与未成年人保护，这也是“正版高清”这一承诺的具体落点。</p>
+        </div>
+        <div class="ex-box ex-wide">
+          <div class="split">
+            <div>
+              <h3><span class="n">3</span>审阅尺度：专业平台如何判断“适合成年人”</h3>
+              <p>“成人向”不等于“低俗化”，这是我们内部反复强调的一条准则。一个内容是否适合成年观众，判断标准在于它是否具备足够的信息密度与情感复杂度：它是否讨论了真实处境，是否尊重拍摄对象，是否提供了可讨论的观点。相反，纯靠刺激画面博取点击的内容，会被我们的审核流程拦截。</p>
+              <p>在分类上，我们把相关内容拆为“叙事片”“观察记录”“方法教程”“人物访谈”四类。叙事片侧重故事完成度，观察记录侧重真实感与资料价值，方法教程侧重可复用性，人物访谈侧重观点深度。四类内容的推荐逻辑不同，也避免了社区内容同质化。对于涉及版权素材的片段，我们要求创作者提供授权说明，未提供的作品不会进入焦点位。</p>
+              <p>此外，平台设立了主题比赛与投票机制，让社区共同参与内容评价。比赛设置明确的创作边界与安全提示，报名、上传、评审、公示四个环节公开可查。我们希望用制度化的方式，让“人猿泰山(大人版)意大利”这一主题在健康的轨道上持续生长，而不是被流量裹挟。</p>
+            </div>
+            <div class="art">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 350'%3E%3Cdefs%3E%3ClinearGradient id='e1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23eef2e6'/%3E%3Cstop offset='1' stop-color='%23c8d8b8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='560' height='350' fill='url(%23e1)'/%3E%3Cg stroke='%232f4d35' stroke-width='2.5' fill='none' opacity='.8'%3E%3Crect x='60' y='60' width='180' height='110' rx='10'/%3E%3Crect x='270' y='60' width='180' height='110' rx='10'/%3E%3Crect x='60' y='195' width='390' height='90' rx='10'/%3E%3C/g%3E%3Cg fill='%235a7d5a'%3E%3Crect x='78' y='78' width='90' height='9' rx='4'/%3E%3Crect x='78' y='96' width='140' height='7' rx='3'/%3E%3Crect x='288' y='78' width='70' height='9' rx='4'/%3E%3Crect x='288' y='96' width='120' height='7' rx='3'/%3E%3Crect x='78' y='215' width='160' height='9' rx='4'/%3E%3Crect x='78' y='233' width='300' height='7' rx='3'/%3E%3C/g%3E%3Cg fill='%23e9c46a'%3E%3Ccircle cx='470' cy='300' r='26'/%3E%3C/g%3E%3C/svg%3E" alt="内容分类示意图：叙事片、观察记录、方法教程与人物访谈四类板块" width="560" height="350">
+            </div>
+          </div>
+        </div>
+        <div class="ex-box ex-wide">
+          <h3><span class="n">4</span>社区生态：让主题持续被讨论、被检验</h3>
+          <p>一个主题能否长期成立，靠的不是单条爆款，而是稳定的讨论氛围。我们在社区侧做了三件事：第一，建立公开的内容评价维度，播放、点赞、收藏之外，增加“信息量”“完成度”“真实性”三项主观评分，让评价更立体；第二，定期发布榜单与创作复盘，把优秀作品的方法论沉淀下来，供新创作者参考；第三，设立投稿与反馈入口，用户可以直接指出内容中的事实错误或不当表达，编辑团队会在两个工作日内响应。</p>
+          <p>在内容生态层面，我们坚持“原创、正版、高清”的底线，同时鼓励多元表达。有人偏爱安静的观察记录，有人擅长犀利的行业分析，有人专注技术细节，这些差异恰恰是社区活力的来源。作为持续运营的品牌平台，我们更看重长期信任：一次小小的标注、一句准确的说明，都会让观众对“人猿泰山(大人版)意大利”这一主题多一分理解。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="sec" id="specials">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <div class="eyebrow">Specials / 专题企划</div>
+          <h2>人猿泰山(大人版)意大利 专题企划</h2>
+          <p>以专题方式组织内容，围绕同一主题持续更新，形成可追溯的观看路径。</p>
+        </div>
+      </div>
+      <div class="spec-grid">
+        <article class="spec">
+          <div class="st"><span class="state">更新中 · 已更 8 期</span><span class="chip">重点专题</span></div>
+          <h3>雨林与成长：第二季创作计划</h3>
+          <p class="desc">邀请 6 位创作者，用各自的方式回答“成长意味着什么”，题材不限纪录、叙事或实验影像。</p>
+          <ul>
+            <li>第 6 期：攀爬者的三次犹豫</li>
+            <li>第 7 期：河岸边的独白练习</li>
+            <li>第 8 期：从林间回到城市的第一天</li>
+          </ul>
+        </article>
+        <article class="spec">
+          <div class="st"><span class="state done">已完结 · 共 5 期</span><span class="chip">口碑专题</span></div>
+          <h3>镜头之外：拍摄现场的真实一天</h3>
+          <p class="desc">走进拍摄现场，记录设备之外的人与事，呈现专业内容生产背后的协作细节。</p>
+          <ul>
+            <li>清晨四点：器材与早餐</li>
+            <li>午后的等待：天气与耐心</li>
+            <li>收工之后：素材整理会</li>
+          </ul>
+        </article>
+        <article class="spec">
+          <div class="st"><span class="state">征集报名中</span><span class="chip">社区共创</span></div>
+          <h3>主题比赛：雨林与成长</h3>
+          <p class="desc">面向所有注册创作者开放，提交 3 至 10 分钟的原创作品，评审含专业评审与社区投票两部分。</p>
+          <ul>
+            <li>报名通道：官网投稿入口提交</li>
+            <li>提交要求：原创、正版素材、高清画质</li>
+            <li>公示时间：评审结束后一周内</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者矩阵 双列 -->
+  <section class="sec" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <div class="eyebrow">Creators / 创作者矩阵</div>
+          <h2>人猿泰山(大人版)意大利 创作者名录</h2>
+          <p>他们是这个主题的长期观察者与实践者，也是社区内容生态最重要的组成部分。</p>
+        </div>
+        <a class="link" href="#submit" id="authorJoin">加入创作者 &rarr;</a>
+      </div>
+      <div class="auth-grid">
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#2f4d35,#5a7d5a)">林</span>
+          <div>
+            <h3>林壑 <span class="field">影像观察</span></h3>
+            <div class="nums"><span>作品 86</span><span>粉丝 12.4万</span></div>
+            <p>纪录影像创作者，长期关注自然与人之间的关系。擅长用长镜头和自然光记录真实状态，作品多次入选平台年度精选。他认为好的记录不是捕捉奇观，而是让观众看见日常里被忽略的细节。</p>
+            <a class="more-author" href="#focus">查看代表作</a>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#8a6a4a,#e9c46a);color:#3b2c10">青</span>
+          <div>
+            <h3>青苔电台 <span class="field">人物访谈</span></h3>
+            <div class="nums"><span>作品 61</span><span>粉丝 9.8万</span></div>
+            <p>声音与访谈类创作者，制作过多个系列对谈节目。她偏爱慢节奏对话，擅长从一句普通的回答里追问出真实处境。她的节目常被听众称为“可以听两遍的访谈”，评论区讨论质量颇高。</p>
+            <a class="more-author" href="#reviews">查看听众评价</a>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#365a3d,#87a37c)">镜</span>
+          <div>
+            <h3>镜头笔记 <span class="field">教程干货</span></h3>
+            <div class="nums"><span>作品 132</span><span>粉丝 16.2万</span></div>
+            <p>专注分镜与拍摄方法的教学型创作者，更新稳定。他的教程以“可复现”著称，每个案例都附带器材清单、时间轴与失败经验。很多新手创作者的第一份拍摄清单，就来自他的频道。</p>
+            <a class="more-author" href="#list">查看教程合集</a>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:linear-gradient(135deg,#5a7d5a,#22382a)">闻</span>
+          <div>
+            <h3>闻声 <span class="field">声音设计</span></h3>
+            <div class="nums"><span>作品 54</span><span>粉丝 7.3万</span></div>
+            <p>环境音采集与声音设计创作者，常年在户外记录自然声景。他坚持“先监听再开机”，认为声音是影像里最容易被忽略、也最能决定沉浸感的元素。其音频素材包在社区内被大量引用。</p>
+            <a class="more-author" href="#rank">查看榜单表现</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 双列短评 -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <div class="eyebrow">Reviews / 用户评价</div>
+          <h2>人猿泰山(大人版)意大利 口碑摘录</h2>
+          <p>来自社区的真实反馈，涵盖观看体验、内容专业度与平台服务三个维度。</p>
+        </div>
+      </div>
+      <div class="rev-wrap">
+        <div class="rev">
+          <p>深夜刷到那条河岸徒步的记录，看完居然很平静。没有夸张配乐，也没有刻意煽情，就是走路、停顿、看天。这种“不着急”的内容现在太少了。</p>
+          <div class="who"><span class="a" style="background:#2f4d35">陈</span><span>陈默</span><span class="stars">★★★★★</span></div>
+        </div>
+        <div class="rev">
+          <p>分镜拆解那期对我帮助很大，按清单重拍了一遍自己的素材，成片果然顺了很多。教程里连“为什么这样切”都讲了，不是丢模板让人照抄。</p>
+          <div class="who"><span class="a" style="background:#8a6a4a">阿</span><span>阿泽</span><span class="stars">★★★★★</span></div>
+        </div>
+        <div class="rev">
+          <p>页面加载速度不错，但有几个视频的简介写得略短，想听更多幕后信息。希望之后能补充拍摄花絮，尤其是取景地的信息。</p>
+          <div class="who"><span class="a" style="background:#5a7d5a">林</span><span>林间小路</span><span class="stars">★★★★☆</span></div>
+        </div>
+        <div class="rev">
+          <p>投稿流程比想象中简单，上传后三天就收到编辑反馈，指出了两处素材授权不清晰的问题，改完重新提交就通过了。这种认真反而让人放心。</p>
+          <div class="who"><span class="a" style="background:#365a3d">何</span><span>何方</span><span class="stars">★★★★★</span></div>
+        </div>
+        <div class="rev">
+          <p>访谈节目是我心里的年度最佳。主持人愿意等，嘉宾也愿意说真话，很多所谓“深度对谈”其实都在赶时间，这里没有。</p>
+          <div class="who"><span class="a" style="background:#e9c46a;color:#3b2c10">苏</span><span>苏小满</span><span class="stars">★★★★★</span></div>
+        </div>
+        <div class="rev">
+          <p>整体内容质量在线，但榜单更新频率可以再快一点。另外希望增加按拍摄地点筛选的功能，找取景资料会方便很多。</p>
+          <div class="who"><span class="a" style="background:#22382a">南</span><span>南桥</span><span class="stars">★★★☆☆</span></div>
+        </div>
+        <div class="rev">
+          <p>孩子不小了，家里一起看了几期观察记录，讨论了很多关于自然和勇气的话题。当然，涉及成人的那部分我们自己也会先筛一遍。</p>
+          <div class="who"><span class="a" style="background:#5a7d5a">周</span><span>周末时光</span><span class="stars">★★★★☆</span></div>
+        </div>
+        <div class="rev">
+          <p>收藏夹快满了。最喜欢的是那种能当资料反复看的片子，比如收音清单和器材准备，每次拍摄前都翻出来对照一遍。</p>
+          <div class="who"><span class="a" style="background:#8a6a4a">吴</span><span>吴一凡</span><span class="stars">★★★★★</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section class="sec" id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <div class="eyebrow">Ranking / 数据榜单</div>
+          <h2>人猿泰山(大人版)意大利 榜单速览</h2>
+          <p>结合播放、收藏与社区评分综合计算，每周一更新，反映内容在社区中的真实位置。</p>
+        </div>
+      </div>
+      <div class="rank-grid">
+        <div class="rank">
+          <h3>热度榜</h3>
+          <small>过去 7 天综合热度</small>
+          <ol>
+            <li><i>1</i><span>雨林回声：成长的第一课</span><em>32.8万</em></li>
+            <li><i>2</i><span>沿着藤蔓向上</span><em>18.3万</em></li>
+            <li><i>3</i><span>丛林视听语言取景观察</span><em>12.4万</em></li>
+            <li><i>4</i><span>河岸七公里</span><em>11.6万</em></li>
+            <li><i>5</i><span>成人视角下的成长母题</span><em>9.7万</em></li>
+          </ol>
+        </div>
+        <div class="rank">
+          <h3>新人榜</h3>
+          <small>首次投稿 90 天内</small>
+          <ol>
+            <li><i>1</i><span>远岸</span><em>6,180 赞</em></li>
+            <li><i>2</i><span>藤与风</span><em>9,240 赞</em></li>
+            <li><i>3</i><span>雾行</span><em>3,860 赞</em></li>
+            <li><i>4</i><span>拾光客</span><em>3,120 赞</em></li>
+            <li><i>5</i><span>岩间记</span><em>2,740 赞</em></li>
+          </ol>
+        </div>
+        <div class="rank">
+          <h3>口碑榜</h3>
+          <small>信息量 / 完成度 / 真实性综合</small>
+          <ol>
+            <li><i>1</i><span>把丛林声音带回城市</span><em>9.6 分</em></li>
+            <li><i>2</i><span>从灵感到成片</span><em>9.4 分</em></li>
+            <li><i>3</i><span>三分钟读懂分镜</span><em>9.3 分</em></li>
+            <li><i>4</i><span>雨季七天的声音记录</span><em>9.1 分</em></li>
+            <li><i>5</i><span>拍摄现场的真实一天</span><em>8.9 分</em></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 辅助区 企业动态 + 合作 + FAQ -->
+  <section class="sec" id="aux">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t">
+          <div class="eyebrow">Updates / 企业动态 · 帮助</div>
+          <h2>人猿泰山(大人版)意大利 官方动态与常见问题</h2>
+          <p>品牌资讯、合作进展与使用过程中的常见疑问，集中在此说明。</p>
+        </div>
+      </div>
+      <div class="aux-grid">
+        <div>
+          <div class="news">
+            <div class="news-item">
+              <time>2026.11.28</time>
+              <div>
+                <h3>第二季创作计划上线，新增 12 部高清内容</h3>
+                <p>围绕丛林成长主题，联合 6 位创作者完成首批内容发布，全部通过正版素材复核。</p>
+              </div>
+            </div>
+            <div class="news-item">
+              <time>2026.11.20</time>
+              <div>
+                <h3>主题比赛「雨林与成长」报名通道开启</h3>
+                <p>参赛作品需为原创，提交截止 2027 年 1 月 15 日，评审包含专业评审与社区投票。</p>
+              </div>
+            </div>
+            <div class="news-item">
+              <time>2026.11.12</time>
+              <div>
+                <h3>社区评分维度升级，新增三项主观评分</h3>
+                <p>在播放与点赞之外，增加信息量、完成度、真实性评分，帮助用户更立体地判断内容。</p>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:22px">
+            <h3 style="font-size:16px;color:var(--green-deep);margin-bottom:12px">合作品牌与伙伴</h3>
+            <div class="partners">
+              <div class="partner"><span class="pdot"></span>山林影像工作室</div>
+              <div class="partner"><span class="pdot"></span>远岸户外装备</div>
+              <div class="partner"><span class="pdot"></span>声场音频实验室</div>
+              <div class="partner"><span class="pdot"></span>青苔内容学院</div>
+            </div>
+          </div>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>平台的内容主要是哪些类型？</summary>
+            <p>以丛林成长主题为核心的原创影像内容，涵盖叙事片、观察记录、方法教程与人物访谈四类，全部为高清正版或经授权内容。</p>
+          </details>
+          <details>
+            <summary>如何提交自己的作品？</summary>
+            <p>通过官网右上角“投稿入口”或页面底部投稿按钮提交，填写作品信息与素材授权说明，编辑团队会在三个工作日内反馈。</p>
+          </details>
+          <details>
+            <summary>“大人版”内容如何做分级提示？</summary>
+            <p>涉及成人议题的作品会在简介中标注主题提示与适龄建议，涉及情景演绎的片段需明确说明，平台不提供任何违规内容。</p>
+          </details>
+          <details>
+            <summary>榜单的更新时间与计算方式？</summary>
+            <p>榜单每周一更新，综合播放量、收藏数与社区评分计算，热度榜与口碑榜的权重不同，具体规则已在榜单页说明。</p>
+          </details>
+          <details>
+            <summary>可以下载视频或使用平台素材吗？</summary>
+            <p>平台提供部分官方素材包供创作使用，下载前请阅读授权范围；未经授权的二次传播或商用属于违规行为。</p>
+          </details>
+          <details>
+            <summary>如何参与主题比赛与社区投票？</summary>
+            <p>注册后进入比赛专题页报名，作品通过初审即进入公示，所有注册用户均可参与投票，投票结果与专业评审共同决定名次。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 CTA -->
+  <section class="sec" id="submit">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的作品带进社区</h2>
+          <p>无论是一次安静的观察记录，还是一份扎实的拍摄攻略，都值得被认真对待。人猿泰山(大人版)意大利官方投稿通道持续开放，期待你的创意与挑战。</p>
+        </div>
+        <div class="btns">
+          <button class="btn btn-gold" id="submitBtn">立即投稿</button>
+          <button class="btn btn-ghost" style="background:transparent;color:#f2eddc;border-color:rgba(255,255,255,.45)" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="mark">泰</span>
+          <span><b>丛林映像 Taoist</b><small>官方网站</small></span>
+        </a>
+        <p>人猿泰山(大人版)意大利官方网站，深耕丛林成长主题影像的原创平台。我们坚持正版高清、专业审阅与持续运营，为用户与创作者提供值得信赖的内容生态。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#focus">焦点推荐</a>
+        <a href="#list">精选视频</a>
+        <a href="#specials">专题企划</a>
+        <a href="#rank">数据榜单</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#authors">创作者名录</a>
+        <a href="#reviews">用户评价</a>
+        <a href="#submit">投稿入口</a>
+        <a href="#aux">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#explain">品牌解析</a>
+        <a href="#aux">企业动态</a>
+        <a href="#aux">合作品牌</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 丛林映像 Taoist 官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容备案信息：品牌原创内容平台 · 正版高清 · 企业级内容生态</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast">已复制</div>
+
+<!-- 评论弹窗 -->
+<div class="modal" id="commentModal">
+  <div class="modal-card">
+    <button class="close-m" data-close="commentModal">✕</button>
+    <h3>发表你的看法</h3>
+    <p>友善、具体、有信息量的评论会被优先展示。</p>
+    <label for="cmtName">昵称</label>
+    <input id="cmtName" type="text" placeholder="例如：林间小路">
+    <label for="cmtText">评论内容</label>
+    <textarea id="cmtText" placeholder="说说你的观看感受或建议…"></textarea>
+    <div class="m-act">
+      <button class="btn btn-ghost" data-close="commentModal">取消</button>
+      <button class="btn btn-primary" id="cmtSend">提交评论</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal" id="shareModal">
+  <div class="modal-card">
+    <button class="close-m" data-close="shareModal">✕</button>
+    <h3>分享本页</h3>
+    <p>把「人猿泰山(大人版)意大利」专题分享给朋友，或复制链接自行发送。</p>
+    <div class="share-row">
+      <button class="btn btn-ghost" data-share="微信">微信</button>
+      <button class="btn btn-ghost" data-share="微博">微博</button>
+      <button class="btn btn-ghost" data-share="QQ">QQ</button>
+    </div>
+    <div class="m-act">
+      <button class="btn btn-primary" id="copyLink">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal">
+  <div class="modal-card">
+    <button class="close-m" data-close="submitModal">✕</button>
+    <h3>投稿入口</h3>
+    <p>请填写基本信息，编辑团队将在三个工作日内与你联系。</p>
+    <label for="subName">创作者昵称</label>
+    <input id="subName" type="text" placeholder="你的昵称">
+    <label for="subTitle">作品标题</label>
+    <input id="subTitle" type="text" placeholder="例如：河岸七公里">
+    <label for="subType">内容类型</label>
+    <select id="subType">
+      <option>观察记录</option>
+      <option>叙事片</option>
+      <option>方法教程</option>
+      <option>人物访谈</option>
+    </select>
+    <label for="subNote">作品说明</label>
+    <textarea id="subNote" placeholder="简述创作背景与素材授权情况…"></textarea>
+    <div class="m-act">
+      <button class="btn btn-ghost" data-close="submitModal">取消</button>
+      <button class="btn btn-primary" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal" id="authorModal">
+  <div class="modal-card">
+    <button class="close-m" data-close="authorModal">✕</button>
+    <h3>创作者档案</h3>
+    <p id="authorModalText">这里展示创作者的领域、作品数量与简介，帮助观众快速了解其创作方向。</p>
+    <div class="m-act"><button class="btn btn-primary" data-close="authorModal">知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  // 公告收起
+  var announceBar = document.getElementById('announceBar');
+  document.getElementById('announceClose').addEventListener('click', function(){
+    announceBar.style.display = 'none';
+    document.documentElement.style.setProperty('--stick-h','52px');
+  });
+
+  // 移动端导航
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 980){
+      nav.classList.remove('open');
+      burger.textContent = '☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索反馈
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var hint = document.createElement('div');
+  hint.className = 'search-hint';
+  searchInput.parentNode.parentNode.insertBefore(hint, searchInput.parentNode.nextSibling);
+  var pool = ['雨林回声','丛林视听语言','河岸七公里','分镜拆解','环境音采集','成长母题','拍摄现场','新人榜','主题比赛'];
+  function doSearch(){
+    var v = searchInput.value.trim();
+    if(!v){ hint.classList.remove('show'); hint.textContent=''; return; }
+    var hit = pool.filter(function(k){ return k.indexOf(v) !== -1 || v.indexOf(k) !== -1; });
+    hint.classList.add('show');
+    if(hit.length){
+      hint.textContent = '为你找到 ' + hit.length + ' 个相关内容：' + hit.join('、');
+    }else{
+      hint.textContent = '未找到匹配内容，换一个关键词试试，或前往投稿入口推荐内容。';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  // 点赞 / 取消
+  document.querySelectorAll('.like-btn, .mini-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes') || '0', 10);
+      var on = btn.classList.toggle('on');
+      var num = on ? base + 1 : base;
+      if(btn.classList.contains('mini-like')){
+        btn.textContent = (on ? '♥ ' : '♡ ') + (num >= 1000 ? (num/1000).toFixed(1)+'k' : num);
+        btn.setAttribute('data-likes', base);
+      }else{
+        btn.textContent = (on ? '♥ 已赞' : '♡ 点赞');
+      }
+      if(on) toast('已点赞，感谢支持');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '★ 收藏';
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.vact .act').forEach(function(btn){
+    if(btn.textContent.indexOf('收藏') !== -1){
+      btn.addEventListener('click', function(){
+        var on = btn.classList.toggle('on');
+        btn.textContent = on ? '已收藏' : '收藏';
+        toast(on ? '已加入收藏夹' : '已取消收藏');
+      });
+    }
+  });
+
+  // 评论弹窗
+  var commentModal = document.getElementById('commentModal');
+  document.querySelectorAll('.cmt-btn').forEach(function(b){
+    b.addEventListener('click', function(){ commentModal.classList.add('show'); });
+  });
+  document.getElementById('cmtSend').addEventListener('click', function(){
+    var name = document.getElementById('cmtName').value.trim();
+    var text = document.getElementById('cmtText').value.trim();
+    if(!text){ toast('请先填写评论内容'); return; }
+    commentModal.classList.remove('show');
+    document.getElementById('cmtText').value = '';
+    toast('评论已提交，审核后展示');
+  });
+
+  // 分享
+  var shareModal = document.getElementById('shareModal');
+  document.querySelectorAll('.share-btn, #shareBtn').forEach(function(b){
+    b.addEventListener('click', function(){ shareModal.classList.add('show'); });
+  });
+  document.querySelectorAll('[data-share]').forEach(function(b){
+    b.addEventListener('click', function(){
+      toast('已生成' + b.getAttribute('data-share') + '分享提示');
+      shareModal.classList.remove('show');
+    });
+  });
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var text = document.title + ' — 丛林映像官方网站';
+    function done(){ toast('链接已复制'); shareModal.classList.remove('show'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){
+        fallbackCopy(text); done();
+      });
+    }else{
+      fallbackCopy(text); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  // 投稿弹窗
+  var submitModal = document.getElementById('submitModal');
+  ['submitBtn','submitBtnTop'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.addEventListener('click', function(){ submitModal.classList.add('show'); });
+  });
+  document.getElementById('authorJoin').addEventListener('click', function(e){
+    e.preventDefault(); submitModal.classList.add('show');
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var title = document.getElementById('subTitle').value.trim();
+    if(!name || !title){ toast('请填写昵称与作品标题'); return; }
+    submitModal.classList.remove('show');
+    document.getElementById('subName').value = '';
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subNote').value = '';
+    toast('投稿已提交，编辑将在三个工作日内联系你');
+  });
+
+  // 作者信息弹窗
+  document.querySelectorAll('.more-author').forEach(function(a){
+    a.addEventListener('click', function(){
+      var card = a.closest('.author');
+      var name = card.querySelector('h3').textContent.trim();
+      var desc = card.querySelector('p').textContent.trim();
+      document.getElementById('authorModalText').textContent = name + '：' + desc;
+      document.getElementById('authorModal').classList.add('show');
+      return false;
+    });
+  });
+
+  // 弹窗关闭
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.getElementById(b.getAttribute('data-close')).classList.remove('show');
+    });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) m.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 数据滚动（首屏统计）
+  var stats = document.querySelectorAll('.stat b');
+  var statText = [];
+  stats.forEach(function(el){ statText.push(el.textContent); });
+  function animateStats(){
+    stats.forEach(function(el, i){
+      var raw = statText[i];
+      var num = parseFloat(raw.replace(/[^\d.]/g,''));
+      if(isNaN(num)) return;
+      var suffix = raw.replace(/[\d.,]/g,'');
+      var decimals = (raw.split('.')[1] || '').replace(/[^\d]/g,'').length;
+      var prefix = raw.indexOf('.') > -1 ? '' : '';
+      var start = null, dur = 900;
+      function step(t){
+        if(!start) start = t;
+        var p = Math.min((t - start)/dur, 1);
+        var val = num * (1 - Math.pow(1-p, 3));
+        if(decimals > 0) el.textContent = val.toFixed(decimals) + suffix;
+        else el.textContent = Math.round(val).toLocaleString('en-US') + suffix;
+        if(p < 1) requestAnimationFrame(step);
+        else el.textContent = raw;
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  var hero = document.getElementById('hero');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateStats(); io.disconnect(); }
+      });
+    }, {threshold:.3});
+    io.observe(hero);
+  }
+
+  // 卡片轻微入场
+  if('IntersectionObserver' in window){
+    var items = document.querySelectorAll('.focus-card, .vitem, .vrow, .spec, .author, .rev, .rank');
+    items.forEach(function(el){
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(14px)';
+      el.style.transition = 'opacity .5s ease, transform .5s ease';
+    });
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.opacity = '1';
+          en.target.style.transform = 'translateY(0)';
+          io2.unobserve(en.target);
+        }
+      });
+    }, {threshold:.12});
+    items.forEach(function(el){ io2.observe(el); });
+  }
+})();
+</script>
+</body>
+              </html>
